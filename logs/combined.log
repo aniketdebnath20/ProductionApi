@@ -1,3 +1,11 @@
 {"level":"info","message":"Hello logger route hit","service":"acquisitions-api"}
 {"level":"info","message":"::1 - - [02/Feb/2026:07:24:16 +0000] \"GET / HTTP/1.1\" 200 23 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\"","service":"acquisitions-api"}
 {"level":"info","message":"::1 - - [02/Feb/2026:07:24:16 +0000] \"GET /favicon.ico HTTP/1.1\" 404 150 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\"","service":"acquisitions-api"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [04/Feb/2026:08:22:33 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 400 92 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"acquisitions-api"}
+{"level":"info","message":"User aniket@gmail.com created successfully","service":"acquisitions-api"}
+{"level":"info","message":"User registered successfully: aniket@gmail.com","service":"acquisitions-api"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [04/Feb/2026:08:22:48 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 103 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"acquisitions-api"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [04/Feb/2026:08:23:58 +0000] \"POST /api/auth/logout HTTP/1.1\" 404 155 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"acquisitions-api"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [04/Feb/2026:08:24:13 +0000] \"POST /api/auth/logout HTTP/1.1\" 404 155 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"acquisitions-api"}
+{"level":"info","message":"User signed out successfully","service":"acquisitions-api"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [04/Feb/2026:08:24:47 +0000] \"POST /api/auth/sign-out HTTP/1.1\" 200 42 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"acquisitions-api"}
